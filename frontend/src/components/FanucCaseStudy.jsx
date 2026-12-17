@@ -249,6 +249,19 @@ export const FanucCaseStudy = ({ onClose }) => {
             executed.
           </p>
         </Reveal>
+        <Reveal delay={0.12}>
+          <div className="mt-10 max-w-3xl">
+            <ResultsTable
+              testid="fanuc-results-table"
+              dark
+              rows={[
+                ["Operators per shell", "6 operators", "2 robots"],
+                ["Time per shell", "40 minutes", "6 minutes"],
+                ["Shell models supported", "—", "5 models"],
+              ]}
+            />
+          </div>
+        </Reveal>
       </section>
 
       <Divider />
@@ -288,41 +301,6 @@ export const FanucCaseStudy = ({ onClose }) => {
           </figure>
         </Reveal>
       </section>
-
-      <Divider />
-
-      {/* 9 — PROBLEM (recruiter summary) */}
-      <Section n="07" label="Problem" heading="Problem">
-        <Body>Trimming and drilling shells by hand took 6 operators and 40 minutes per shell.</Body>
-      </Section>
-
-      {/* 10 — MY ROLE */}
-      <Section n="08" label="My Role" heading="My Role">
-        <Body>I refined the robot programs and tuned the vision system for production use across 5 shell models.</Body>
-      </Section>
-
-      {/* 11 — WHAT I DID */}
-      <Section n="09" label="What I Did" heading="What I Did">
-        <BulletList
-          items={[
-            "Refined point-to-point robot programs for trim and drill paths",
-            "Tuned vision and lighting for reliable part detection across 5 shell models",
-            "Worked on a dual-robot cell for trim and drill operations",
-          ]}
-        />
-      </Section>
-
-      {/* 12 — RESULTS TABLE */}
-      <Section n="10" label="Results" heading="Results">
-        <ResultsTable
-          testid="fanuc-results-table"
-          dark
-          rows={[
-            ["Operators per shell", "6 operators", "2 robots"],
-            ["Time per shell", "40 minutes", "6 minutes"],
-          ]}
-        />
-      </Section>
 
       {/* Lightbox */}
       <AnimatePresence>

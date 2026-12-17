@@ -12,11 +12,11 @@ const SPAN = {
 
 export const Projects = ({ onOpen }) => {
   return (
-    <section id="projects" className="relative pt-24 pb-12 sm:pt-32 sm:pb-16">
+    <section id="projects" className="relative scroll-mt-20 pt-12 pb-6 sm:pt-16 sm:pb-8">
       <div className="max-w-[1400px] mx-auto px-6 sm:px-10">
         <Reveal>
           <div className="max-w-3xl">
-            <span className="font-mono text-xs tracking-[0.28em] uppercase text-[#67D7FF]">02 / Projects</span>
+            <span className="font-mono text-xs tracking-[0.28em] uppercase text-[#67D7FF]">01 / Projects</span>
             <h2 className="mt-5 font-display font-light tracking-tight text-4xl sm:text-6xl text-[#F3F7FA]">
               Selected Engineering Work
             </h2>
@@ -27,7 +27,7 @@ export const Projects = ({ onOpen }) => {
           </div>
         </Reveal>
 
-        <div className="mt-14 grid grid-cols-1 md:grid-cols-6 gap-5 lg:gap-6">
+        <div className="mt-10 grid grid-cols-1 md:grid-cols-6 gap-5 lg:gap-6">
           {PROJECTS.map((p, i) => {
             const featured = p.emphasis === "featured";
             const large = p.emphasis === "large";
@@ -44,7 +44,7 @@ export const Projects = ({ onOpen }) => {
               >
                 {featured ? (
                   <div className="grid sm:grid-cols-2">
-                    <div className="relative h-64 sm:h-[420px] overflow-hidden">
+                    <div className="relative h-64 sm:h-[470px] overflow-hidden">
                       <img
                         src={p.cover}
                         alt={p.title}
@@ -61,6 +61,7 @@ export const Projects = ({ onOpen }) => {
                         {p.title}
                       </h3>
                       <p className="mt-3 text-[#9AA8B3] text-sm leading-relaxed max-w-md">{p.summary}</p>
+                      {p.hook && <p className="mt-4 border-l-2 border-[#67D7FF] pl-3 text-[#C7D2DB] text-sm leading-relaxed max-w-md">{p.hook}</p>}
                       <div className="mt-5 flex flex-wrap gap-2">
                         {p.tags.slice(0, 4).map((t) => (
                           <span key={t} className="text-[11px] font-mono tracking-wide uppercase text-[#9AA8B3] border border-white/10 rounded px-2 py-1">
@@ -76,7 +77,7 @@ export const Projects = ({ onOpen }) => {
                   </div>
                 ) : large ? (
                   <div className="grid sm:grid-cols-2">
-                    <div className="relative h-64 sm:h-[380px] overflow-hidden">
+                    <div className="relative h-64 sm:h-[430px] overflow-hidden">
                       <img
                         src={p.cover}
                         alt={p.title}
@@ -90,6 +91,7 @@ export const Projects = ({ onOpen }) => {
                         {p.title}
                       </h3>
                       <p className="mt-3 text-[#9AA8B3] text-sm leading-relaxed max-w-md">{p.summary}</p>
+                      {p.hook && <p className="mt-4 border-l-2 border-[#67D7FF] pl-3 text-[#C7D2DB] text-sm leading-relaxed max-w-md">{p.hook}</p>}
                       <div className="mt-5 flex flex-wrap gap-2">
                         {p.tags.slice(0, 4).map((t) => (
                           <span key={t} className="text-[11px] font-mono tracking-wide uppercase text-[#9AA8B3] border border-white/10 rounded px-2 py-1">
@@ -116,6 +118,7 @@ export const Projects = ({ onOpen }) => {
                     <div className="p-6 flex flex-col flex-1 border-t border-white/5">
                       <span className="font-mono text-[11px] tracking-[0.18em] text-[#67D7FF]">{p.date || p.year}</span>
                       <h3 className="mt-2.5 font-display text-xl text-[#F3F7FA] leading-snug">{p.title}</h3>
+                      {p.hook && <p className="mt-3 border-l-2 border-[#67D7FF] pl-3 text-[#C7D2DB] text-sm leading-relaxed">{p.hook}</p>}
                       <div className="mt-4 flex flex-wrap gap-2">
                         {p.tags.slice(0, 3).map((t) => (
                           <span key={t} className="text-[10px] font-mono tracking-wide uppercase text-[#9AA8B3] border border-white/10 rounded px-2 py-1">

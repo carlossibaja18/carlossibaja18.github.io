@@ -25,24 +25,11 @@ const CARDS = [
       "Next: Catch manufacturability issues earlier and document them faster",
     ],
   },
-  {
-    id: "systematic-trading-bot",
-    title: "Systematic Trading Bot",
-    status: "Paper Trading Only",
-    description:
-      "A systematic trading system built to learn Python, data, and risk controls. Paper trading first, no real money until it is validated for months.",
-    bullets: [
-      "Stack: Python, Alpaca free API, backtesting",
-      "Current step: Paper trading and backtesting only, validating rules before any real money",
-      "Next: Keep validating for months, tiny real money only after validated paper trading",
-    ],
-    note: "Note: Side learning project, not an income plan, never touches Miami move money",
-  },
 ];
 
 export const CurrentlyBuilding = () => {
   return (
-    <section id="currently-building" data-testid="currently-building-section" className="relative py-12 sm:py-16">
+    <section id="currently-building" data-testid="currently-building-section" className="relative scroll-mt-20 py-10 sm:py-14">
       <div className="max-w-[1400px] mx-auto px-6 sm:px-10">
         <Reveal>
           <div className="max-w-3xl">
@@ -56,7 +43,7 @@ export const CurrentlyBuilding = () => {
           </div>
         </Reveal>
 
-        <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-5 lg:gap-6">
+        <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6">
           {CARDS.map((card, i) => (
             <Reveal key={card.id} delay={i * 0.06}>
               <div

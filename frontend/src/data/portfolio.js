@@ -12,15 +12,15 @@ export const PROFILE = {
     "Mechanical & design-focused engineer working across robotics, automation, and product development.",
   intro:
     "I build, test, and refine real hardware — cobots, tooling, fixtures, and prototypes. My work lives where mechanical design meets the shop floor: turning manual, inconsistent processes into repeatable, manufacturable systems. I'm now focused on mechanical design and product development roles.",
-  location: "San Diego, CA · Relocating to Miami, FL — Dec 2026",
-  email: "Carlossibaja18@gmail.com",
+  location: "Miami, FL · From January 2027",
+  email: "carlossibaja18@gmail.com",
   linkedin: "https://www.linkedin.com/in/carlos-sibaja-enginnering",
   focus: ["Robotics", "Automation", "Tooling & Fixtures", "CAD", "Prototyping", "Testing"],
 };
 
 export const LINKS = [
   { label: "LinkedIn", value: "Connect professionally", href: "https://www.linkedin.com/in/carlos-sibaja-enginnering", icon: "linkedin" },
-  { label: "Email", value: "Carlossibaja18@gmail.com", href: "mailto:Carlossibaja18@gmail.com", icon: "mail" },
+  { label: "Email", value: "carlossibaja18@gmail.com", href: "mailto:carlossibaja18@gmail.com", icon: "mail" },
   { label: "Resume", value: "Download PDF", href: "#resume", icon: "file", action: "resume" },
   { label: "Drone Work", value: "Aerial photography", href: "#drone", icon: "camera", action: "scroll" },
 ];
@@ -32,6 +32,7 @@ export const PROJECTS = [
     emphasis: "featured",
     custom: "cobot",
     date: "2026",
+    hook: "Custom fixture + 3D-printed welder holder + vacuum handling, integrated and tested as one system",
     title: "Cobot Ultrasonic Welding Automation",
     summary:
       "Developed a cobot-assisted ultrasonic welding concept for spa components to reduce variation from manual handling and improve repeatability — combining fixture design, custom welder mounting, vacuum-assisted handling, cobot programming, and iterative physical testing.",
@@ -51,6 +52,7 @@ export const PROJECTS = [
     emphasis: "large",
     custom: "fanuc",
     date: "2026",
+    hook: "6 operators / ~40 min manual \u2192 2 robots / ~6 min, across 5 shell models",
     title: "FANUC Vision-Guided Dual-Robot Trim & Drill Automation",
     summary:
       "Improved a dual-FANUC vision-guided trim-and-drill process automating hole cutting in spa shells on a conveyor cell — refining lighting and vision conditions, adjusting point-to-point drilling locations, correcting positional offsets, and tuning hole diameters across five shell models.",
@@ -72,6 +74,7 @@ export const PROJECTS = [
     emphasis: "medium",
     custom: "eco",
     date: "2022–2023",
+    hook: "SolidWorks vehicle and aerodynamic shell CAD, plus hands-on fabrication and assembly",
     title: "FIU Eco Engineering Club — Vehicle Design & Fabrication",
     summary:
       "As a junior member of FIU's Eco Engineering Club, I supported CAD work for the vehicle and aerodynamic shell in SolidWorks and contributed to hands-on fabrication — sanding, building, welding support, and assembly — for an energy-efficient Shell Eco-marathon urban-concept vehicle.",
@@ -91,6 +94,7 @@ export const PROJECTS = [
     emphasis: "medium",
     custom: "vex",
     date: "2022–2023",
+    hook: "CAD drivetrain and mounting design, built into competition hardware",
     title: "FIU VEX Robotics — CAD Drivetrain & Mounting Design",
     summary:
       "During my sophomore year at Florida International University, I contributed to a VEX competition robot through CAD design of wheel/drivetrain components and mounting points — an early hands-on introduction to CAD, robotics packaging, and turning digital concepts into real competition hardware. I also supported teammates with smaller coding and fixture tasks during build iterations.",
@@ -169,21 +173,6 @@ export const TIMELINE = [
     meta: ["Fixture Development", "End-Effector Tooling", "Vacuum Integration", "Cobot Programming"],
     featured: true,
     cobotLink: true,
-  },
-  {
-    date: "2027",
-    title: "2027 Plans",
-    context: "Future Plans",
-    desc: "Plans for 2027 after moving to Miami.",
-    meta: ["PLANS"],
-    planned: true,
-    bullets: [
-      "Working toward finishing school at FIU, Mechanical Engineering",
-      "Working on ocean research in Miami",
-      "Expanding AI knowledge for mechanical design",
-      "Expanding CAD skills in SolidWorks, DFM, GD&T, and FEA",
-      "Living in Miami, Florida",
-    ],
   },
 ];
 

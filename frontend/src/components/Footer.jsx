@@ -25,7 +25,7 @@ export const Footer = () => {
           <p className="font-display text-lg text-[#F3F7FA] tracking-tight">
             Carlos Sibaja<span className="text-[#67D7FF]">.</span>
           </p>
-          <p className="mt-1 text-[#9AA8B3] text-xs tracking-wide">Mechanical Engineering / Automation</p>
+          <p className="mt-1 text-[#9AA8B3] text-xs tracking-wide">Mechanical Design / Product Development / Robotics</p>
           <p className="mt-1 text-[#9AA8B3]/70 text-xs">© 2026</p>
         </div>
         <nav className="flex flex-wrap gap-x-6 gap-y-2">
@@ -46,6 +46,13 @@ export const Footer = () => {
             className="text-[#9AA8B3] hover:text-[#67D7FF] text-xs tracking-[0.15em] uppercase transition-colors"
           >
             LinkedIn
+          </a>
+          <a
+            href="mailto:carlossibaja18@gmail.com"
+            data-testid="footer-contact"
+            className="text-[#9AA8B3] hover:text-[#67D7FF] text-xs tracking-[0.15em] uppercase transition-colors"
+          >
+            Contact
           </a>
           <a
             href={RESUME_URL || "#"}

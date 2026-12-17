@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Linkedin, Mail, FileText } from "lucide-react";
 import { PROJECTS } from "../data/portfolio";
 import { HeroRobot } from "./HeroRobot";
 import { scrollToId } from "./SmoothScroll";
@@ -20,7 +20,7 @@ export const Hero = ({ onOpenProject }) => {
   const open = () => featured && onOpenProject?.(featured);
 
   return (
-    <section id="home" className="relative min-h-screen flex flex-col items-center overflow-hidden pt-24 pb-16">
+    <section id="home" className="relative flex flex-col items-center overflow-hidden pt-24 pb-10">
       <div className="absolute inset-0 grid-lines opacity-[0.18]" />
       <div className="absolute top-[50%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-[640px] h-[640px] rounded-full bg-[#67D7FF]/[0.07] blur-[150px] pointer-events-none" />
 
@@ -34,9 +34,27 @@ export const Hero = ({ onOpenProject }) => {
         <h1 className="font-display font-light tracking-tight text-4xl sm:text-6xl lg:text-7xl text-[#F3F7FA] leading-none">
           Carlos Sibaja
         </h1>
-        <p className="mt-3 font-mono text-[11px] sm:text-xs tracking-[0.5em] uppercase text-[#67D7FF] pl-[0.5em]">
-          Engineering
+        <p className="mt-3 font-mono text-[11px] sm:text-xs tracking-[0.35em] uppercase text-[#67D7FF] pl-[0.35em]">
+          Mechanical Design · Manufacturing Engineer
         </p>
+        <p className="mt-4 mx-auto max-w-2xl px-2 text-[#C7D2DB] text-sm sm:text-base leading-relaxed">
+          FIU mechanical engineering student building in SolidWorks — DFM, prototyping, and automation
+          tooling that survives the shop floor. Based in Miami from January 2027.
+        </p>
+        <p className="mt-2 mx-auto max-w-2xl px-2 text-[#9AA8B3] text-xs sm:text-sm leading-relaxed">
+          Seeking mechanical design, product development, and robotics roles in South Florida or remote.
+        </p>
+        <div className="mt-5 flex flex-wrap items-center justify-center gap-2.5 px-2">
+          <a href="https://www.linkedin.com/in/carlos-sibaja-enginnering" target="_blank" rel="noopener noreferrer" data-testid="hero-linkedin" className="inline-flex items-center gap-2 rounded-full border border-[#67D7FF]/40 px-4 py-2 text-xs tracking-[0.12em] uppercase text-[#F3F7FA] hover:border-[#67D7FF] hover:text-[#67D7FF] transition-colors">
+            <Linkedin size={14} className="text-[#67D7FF]" /> LinkedIn
+          </a>
+          <a href="mailto:carlossibaja18@gmail.com" data-testid="hero-contact" className="inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-xs tracking-[0.12em] uppercase text-[#F3F7FA] hover:border-[#67D7FF]/60 hover:text-[#67D7FF] transition-colors">
+            <Mail size={14} className="text-[#67D7FF]" /> Contact
+          </a>
+          <a href="/resume/carlos-sibaja-resume.jpg" target="_blank" rel="noopener noreferrer" data-testid="hero-resume" className="inline-flex items-center gap-2 rounded-full bg-[#67D7FF] px-4 py-2 text-xs font-medium tracking-[0.12em] uppercase text-[#080A0D] hover:bg-[#A4EAFF] transition-colors">
+            <FileText size={14} /> Resume
+          </a>
+        </div>
       </motion.div>
 
       {/* Center interactive 3D robot */}
@@ -45,7 +63,7 @@ export const Hero = ({ onOpenProject }) => {
           initial={{ opacity: 0, scale: 0.96 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
-          className="relative w-[86vw] max-w-[560px] h-[46vh] min-h-[340px] sm:h-[54vh] cursor-pointer"
+          className="relative w-[86vw] max-w-[440px] h-[28vh] min-h-[210px] sm:h-[32vh] cursor-pointer"
           onClick={open}
           role="button"
           tabIndex={0}

@@ -12,11 +12,11 @@ export const Timeline = ({ onOpen }) => {
   const cobot = PROJECTS.find((p) => p.custom === "cobot");
 
   return (
-    <section id="timeline" className="relative pt-24 pb-12 sm:pt-32 sm:pb-16 bg-[#0a0d11]">
+    <section id="timeline" className="relative scroll-mt-20 pt-12 pb-8 sm:pt-16 sm:pb-12 bg-[#0a0d11]">
       <div className="absolute inset-0 grid-lines opacity-[0.08] pointer-events-none" />
       <div className="relative max-w-5xl mx-auto px-6 sm:px-10">
         <Reveal>
-          <div className="mb-16 sm:mb-20 max-w-2xl">
+          <div className="mb-12 sm:mb-14 max-w-2xl">
             <span className="font-mono text-xs tracking-[0.28em] uppercase text-[#67D7FF]">04 / Timeline</span>
             <h2 className="mt-5 font-display font-light tracking-tight text-4xl sm:text-6xl text-[#F3F7FA]">
               Engineering Journey
@@ -36,7 +36,7 @@ export const Timeline = ({ onOpen }) => {
             className="absolute top-1 bottom-1 left-[15px] md:left-1/2 md:-translate-x-1/2 w-px origin-top bg-gradient-to-b from-[#67D7FF] to-[#67D7FF]/40"
           />
 
-          <div className="space-y-12 sm:space-y-16">
+          <div className="space-y-10 sm:space-y-12">
             {TIMELINE.map((m, i) => (
               <Milestone
                 key={i}

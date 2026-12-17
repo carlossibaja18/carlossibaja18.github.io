@@ -11,7 +11,6 @@ import { CredentialModal } from "@/components/CredentialModal";
 import { Timeline } from "@/components/Timeline";
 import { AboutMe } from "@/components/AboutMe";
 import { Footer } from "@/components/Footer";
-import { ResumeModule } from "@/components/ResumeModule";
 import { Toaster } from "@/components/ui/sonner";
 import { PROJECTS } from "@/data/portfolio";
 
@@ -27,14 +26,13 @@ function App() {
       <Navbar />
       <main>
         <Hero onOpenProject={setSelected} />
-        <Skills />
         <Projects onOpen={setSelected} />
+        <Skills />
         <CurrentlyBuilding />
         <Timeline onOpen={setSelected} />
         <AboutMe onOpenCredential={() => setCredentialOpen(true)} />
       </main>
       <Footer />
-      <ResumeModule />
       <ProjectModal project={selected} onClose={() => setSelected(null)} />
       <CredentialModal
         open={credentialOpen}

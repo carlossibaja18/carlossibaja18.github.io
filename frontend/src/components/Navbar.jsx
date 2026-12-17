@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { Menu, X, FileText } from "lucide-react";
 import { scrollToId } from "./SmoothScroll";
 
 const LINKS = [
@@ -50,7 +50,7 @@ export const Navbar = () => {
         <button
           onClick={() => go("home")}
           data-testid="nav-logo"
-          className={`flex items-center gap-2 transition-opacity duration-300 ${scrolled ? "opacity-100" : "opacity-0 pointer-events-none"}`}
+          className="flex items-center gap-2"
         >
           <span className="font-display text-sm tracking-[0.2em] uppercase text-[#F3F7FA]">Carlos Sibaja</span>
           <span className="h-1.5 w-1.5 rounded-full bg-[#67D7FF]" />
@@ -72,6 +72,9 @@ export const Navbar = () => {
               )}
             </button>
           ))}
+          <a href="/resume/carlos-sibaja-resume.jpg" target="_blank" rel="noopener noreferrer" data-testid="nav-resume" className="ml-2 inline-flex items-center gap-2 rounded-full border border-[#67D7FF]/50 px-4 py-2 text-xs tracking-[0.14em] uppercase text-[#67D7FF] hover:bg-[#67D7FF] hover:text-[#080A0D] transition-colors">
+            <FileText size={14} /> Resume
+          </a>
         </nav>
 
         <button
@@ -103,6 +106,7 @@ export const Navbar = () => {
                 {l.label}
               </button>
             ))}
+            <a href="/resume/carlos-sibaja-resume.jpg" target="_blank" rel="noopener noreferrer" data-testid="nav-mobile-resume" className="px-2 py-3.5 text-sm tracking-[0.16em] uppercase text-[#67D7FF]">Resume</a>
           </div>
         </motion.nav>
       )}
