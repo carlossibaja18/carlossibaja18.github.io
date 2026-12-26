@@ -34,7 +34,7 @@ export const Projects = ({ onOpen }) => {
             return (
               <motion.button
                 key={p.id}
-                onClick={() => onOpen(p)}
+                onClick={() => (p.href ? window.open(p.href, "_blank", "noopener,noreferrer") : onOpen(p))}
                 data-testid={`project-card-${p.id}`}
                 initial={{ opacity: 0, y: 34 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -70,7 +70,7 @@ export const Projects = ({ onOpen }) => {
                         ))}
                       </div>
                       <span className="mt-7 inline-flex items-center gap-2 text-[#67D7FF] text-sm font-medium">
-                        View Case Study
+                        {p.href ? "Open Live Simulator" : "View Case Study"}
                         <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform duration-200" />
                       </span>
                     </div>
@@ -100,7 +100,7 @@ export const Projects = ({ onOpen }) => {
                         ))}
                       </div>
                       <span className="mt-7 inline-flex items-center gap-2 text-[#67D7FF] text-sm font-medium">
-                        View Case Study
+                        {p.href ? "Open Live Simulator" : "View Case Study"}
                         <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform duration-200" />
                       </span>
                     </div>
@@ -127,7 +127,7 @@ export const Projects = ({ onOpen }) => {
                         ))}
                       </div>
                       <span className="mt-auto pt-5 inline-flex items-center gap-2 text-[#67D7FF] text-sm">
-                        View Case Study
+                        {p.href ? "Open Live Simulator" : "View Case Study"}
                         <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform duration-200" />
                       </span>
                     </div>
