@@ -70,6 +70,19 @@ export const PROJECTS = [
     cover: "/projects/fanuc/IMG_0786.webp",
   },
   {
+    id: "thermal-energy-storage-simulator",
+    emphasis: "medium",
+    date: "2026",
+    hook: "Interactive packed-bed sizing tool: tank, material, temperatures in; stored energy and discharge hours out",
+    title: "Thermal Energy Storage Simulator",
+    summary:
+      "Built to learn thermal storage sizing basics: mass, specific heat, temperature swing, void fraction, insulation loss, and discharge time. A lumped model with its assumptions and limits stated honestly, live and interactive.",
+    tags: ["Thermal Storage", "Engineering Analysis", "Interactive Tool", "AI-Assisted Build"],
+    year: "Interactive Tool",
+    cover: "/projects/thermal/cover.jpg",
+    href: "https://carlossibaja18.github.io/thermal-storage-sim/",
+  },
+  {
     id: "fiu-eco-engineering-vehicle",
     emphasis: "medium",
     custom: "eco",
